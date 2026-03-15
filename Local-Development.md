@@ -1,4 +1,4 @@
-#Local Development
+# Local Development  
 This page covers running **Nexus Blogs** locally in development mode.
 
 ---
